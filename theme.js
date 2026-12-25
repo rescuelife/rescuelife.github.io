@@ -85,6 +85,19 @@ SC.sam=(function(){var h='<defs><radialGradient id="xdn" gradientUnits="userSpac
   h+=W('M-2000 160Q200 146 2400 160V182H-2000Z','#54483C');
   for(i=-9;i<15;i++){n=(i+18)%6;h+=man(i*68+30,174,n===4?.74:1,[2,1,0,3,3,0][n],'#2A2622',F[n]);}
   return h+W('M-2000 172Q200 166 2400 172V182H-2000Z','#2A2622');})();
+/* 개천절: 하늘이 열리는 산과 구름, 신단수(신성한 나무), 빛을 바라보는 곰과 호랑이의 뒷모습 */
+var cld=function(x,y,k,d){return '<g class="xcl" style="animation-duration:'+d+'s">'+G('translate('+x+' '+y+') scale('+k+')',W('M-58 14C-72 14-72-4-58-5-58-20-38-25-30-14-24-32 6-34 12-15 22-27 44-20 42-4 58-6 62 14 46 14Z','#fff',' stroke="#C9D9E8" stroke-width="2"')+S('M-30-14C-20-14-17-2-26 0-33 1-34-7-28-7M12-15C24-14 26 2 15 3 7 3 7-6 13-6','#C9D9E8',2.200))+'</g>';};
+SC.gae='<defs><linearGradient id="xra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8DE9A" stop-opacity="0"/><stop offset="1" stop-color="#F6CF73" stop-opacity=".75"/></linearGradient></defs>'
+ +[-46,-23,0,23,46].map(function(a){return G('rotate('+a+' 200 30)','<path d="M194 30 180-110H220L206 30Z" fill="url(#xra)"/>');}).join('')
+ +W('M-2000 120H-160L-90 74-40 104 20 62 70 98 118 72 200 100 290 66 336 96 392 58 450 104 510 78 580 120H2400V182H-2000Z','#CBDDE9')
+ +W('M64 150 150 56 172 66 200 30 226 62 246 54 340 150Z','#7FA3B8')+W('M150 56 172 66 200 30 226 62 246 54 262 71 244 68 232 80 214 66 200 78 184 68 170 82 156 68 137 70Z','#F4F8FB')
+ +G('translate(200 34)',W('M-2.500-20H2.500L4 2H-4Z','#6B4B32')+C(-9,-24,9,'#3F8A5C')+C(9,-24,9,'#3F8A5C')+C(0,-32,11,'#4F9F6C')+C(0,-21,8,'#4F9F6C'))
+ +cld(96,92,.8,9)+cld(306,86,.86,11)+cld(208,112,.95,13)+cld(-90,70,.9,12)+cld(500,64,.9,10)+cld(-330,100,1,14)+cld(740,96,1,12)
+ +W('M-2000 132H-300Q-120 104 60 134T400 128 720 132H2400V182H-2000Z','#A9CBB2')
+ +pole(318,104,.74)
+ +G('translate(84 158)',W('M-20 0C-26-22-15-35 0-35S26-22 20 0Z','#4A372B')+C(0,-41,13,'#4A372B')+C(-10,-51,5,'#4A372B')+C(10,-51,5,'#4A372B')+C(-10,-51,2.200,'#6E5443')+C(10,-51,2.200,'#6E5443')+C(0,-4,4.500,'#5C4637'))
+ +G('translate(132 158)',S('M15-5C32-4 34-20 27-26','#D98A36',6)+S('M28.500-21 32-25','#3A2A1E',3)+W('M-17 0C-22-20-13-33 0-33S22-20 17 0Z','#D98A36')+C(0,-40,12,'#D98A36')+W('M-12-44-12-55-3-51ZM12-44 12-55 3-51Z','#D98A36')+S('M-16-10H-7M16-10H7M-15-19H-7M15-19H7M-11-27H-5M11-27H5M0-51V-45M-5-49V-45M5-49V-45M-4-39H4','#3A2A1E',2.400))
+ +W('M-2000 162H-400Q-120 140 120 156T480 150 800 158H2400V182H-2000Z','#7FB08C');
 SC.aid=back('#E1EFE7')+'<path class="xe" pathLength="100" d="M-700 66H96L108 46 122 92 134 66H182L200 78C146 44 156 2 182 2 193 2 200 11 200 20 200 11 207 2 218 2 244 2 254 44 200 78L218 66H266L278 46 292 92 304 66H1100" fill="none" stroke="#E30011" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'+G('translate(200 124)',S('M-15-24V-31Q-15-36-10-36H10Q15-36 15-31V-24','#5A6572',5)+'<rect x="-46" y="-25" width="92" height="52" rx="8" fill="#fff" stroke="#12915A" stroke-width="4"/>'+W('M-6-16H6V-5H17V7H6V18H-6V7H-17V-5H-6Z','#12915A'))+hill('','#C4DFD0');
 SC.labor=back('#E3ECF5')+G('translate(196 58) scale(1.15)',W('M0 4H76V66H0Z','#fff',' stroke="#C3CAD2" stroke-width="2"')+W('M76 18H98L114 42V66H76Z','#fff',' stroke="#C3CAD2" stroke-width="2"')+W('M82 24H95L105 42H82Z','#CFE4F5')+W('M0 44H114V52H0Z','#E30011')+W('M34 12H42V20H50V28H42V36H34V28H26V20H34Z','#12915A')+W('M50-4H70V4H50Z','#E30011')+C(26,68,13,'#1C2026')+C(26,68,5.500,'#AEB8C2')+C(90,68,13,'#1C2026')+C(90,68,5.500,'#AEB8C2'))+hill('','#F2F5F9')+crew(66,92,.98,H1,1)+crew(116,96,.94,H2,0)+crew(164,94,.98,H1,0);
 SC.hangul=/*HS*/back('#DDE6F0')+G('translate(200 78)',W('M-104-46H104V52H-104Z','#FBF4E1')+S('M-104-46H104M-104 52H104','#E2D3AC',2)+W('M-114-54H-100V60H-114ZM100-54H114V60H100Z','#8A5A33')+W('M-112-62H-102V-54H-112ZM102-62H112V-54H102ZM-112 60H-102V68H-112ZM102 60H112V68H102Z','#C99A4B')+[['ㄱ',-72,-6],['ㄴ',-36,-6],['ㄷ',0,-6],['ㄹ',36,-6],['ㅁ',72,-6],['ㅏ',-72,36],['ㅑ',-36,36],['ㅓ',0,36],['ㅕ',36,36],['ㅗ',72,36]].map(function(p){return '<text x="'+p[1]+'" y="'+p[2]+'" text-anchor="middle" font-family=\"Apple SD Gothic Neo,Noto Serif KR,Batang,serif\" font-weight=\"800\" font-size="28" fill="#2A2F38">'+p[0]+'</text>';}).join(''))+G('translate(344 84) rotate(24)',W('M-5-74H5V12H-5Z','#A8693C')+W('M-7 10H7V18H-7Z','#D9A520')+W('M-8 18H8Q9 36 0 52-9 36-8 18Z','#23262C'))+hill('','#EEF3F8');
@@ -104,7 +117,7 @@ var T={
  memorial:{g:'현충일, 나라를 지킨 분들을 기억합니다',bar:'#15171C',scene:SC.memorial},
  jeheon:{g:'제헌절, 우리 헌법이 태어난 날',bar:'#15171C',scene:SC.flag},
  buddha:{g:'부처님오신날, 평안한 하루 되세요',bar:'#7A3B52',line:['bulb',['#F28CA0','#F2B705','#5FB88C','#EE7B4A']],fall:['petal',['#F7A8B8','#F9C6D0','#F28CA0']],scene:SC.buddha},
- gae:{g:'개천절, 하늘이 열린 날',bar:'#15171C',scene:SC.flag},
+ gae:{g:'개천절, 하늘이 열린 날',bar:'#2F5468',scene:SC.gae},
  aid:{g:'응급처치의 날, 생명을 살리는 손길',bar:'#0E6B45',line:['flag',['#12915A','#F4F7FA','#E30011']],fall:['heart',['#E8505B','#5FB88C','#F28CA0'],1],hat:BAND,scene:SC.aid},
  labor:{g:'오늘도 고생 많으셨어요',bar:'#003A7C',line:['flag',['#003A7C','#F2B705','#E30011']],fall:['star',['#F2B705','#7FA0C8','#E9C46A']],scene:SC.labor},
  found:{g:'레스큐라이프, 생일 축하해요',bar:'#003A7C',line:['flag',['#E30011','#003A7C','#F2B705']],fall:['bit',['#E30011','#2F74D0','#F2B705','#2F9E6B']],hat:PARTY,scene:SC.found}};
@@ -114,7 +127,7 @@ var CSS='.xm #xmL{position:fixed;left:0;right:0;top:env(safe-area-inset-top);hei
 +'.xh{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;z-index:3;transform-origin:12.56% 50%;animation:xhat .7s cubic-bezier(.2,.9,.3,1) 1.15s both,idle 1.4s ease-in-out 2.7s infinite}@keyframes xhat{0%{opacity:0;transform:translateY(-34%) rotate(9deg)}55%{opacity:1;transform:translateY(0) rotate(-3deg)}78%{transform:rotate(1.2deg)}100%{opacity:1;transform:none}}'
 +'.xword .ln{visibility:hidden}.xn{position:absolute;left:0;top:0;width:100%;height:100%;animation:wp .55s linear .93s both}'
 +'.xg{font-size:20px;font-weight:700;opacity:0;animation:fi .5s ease 1.5s both;margin-bottom:-14px;padding:0 16px;text-align:center;word-break:keep-all}.xs{position:absolute;left:0;right:0;bottom:0;width:100%;height:min(26vh,210px);overflow:visible;animation:xin .6s ease both}@keyframes xin{from{opacity:0}}'
-+'.xw{animation:xwv 2.6s ease-in-out infinite;transform-origin:-36px 0;transform-box:view-box}@keyframes xwv{0%,100%{transform:none}50%{transform:skewY(2.500deg) scaleX(.975)}}.xe{stroke-dasharray:100;animation:xec 2s ease-out .3s both}@keyframes xec{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}.xt{animation:xtw 1.1s ease-in-out infinite}'
++'.xw{animation:xwv 2.6s ease-in-out infinite;transform-origin:-36px 0;transform-box:view-box}@keyframes xwv{0%,100%{transform:none}50%{transform:skewY(2.500deg) scaleX(.975)}}.xcl{animation:xcl 10s ease-in-out infinite alternate}@keyframes xcl{from{transform:translateX(-7px)}to{transform:translateX(9px)}}.xe{stroke-dasharray:100;animation:xec 2s ease-out .3s both}@keyframes xec{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}.xt{animation:xtw 1.1s ease-in-out infinite}'
 +'@media (prefers-reduced-motion:reduce){#xmL i{animation:none!important}.xg{opacity:1}.xe{stroke-dasharray:none}}';
 var t0=0,cur='',bar0='',rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,Q=function(s){return document.querySelector(s);};
 function line(o,k,c){var n=c.length,w=k==='bulb'?30:26,uw=w*n;while(uw<100)uw+=w*n;var m=uw/w,bk='',a='',b='';
