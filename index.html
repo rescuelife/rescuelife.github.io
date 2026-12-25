@@ -71,23 +71,6 @@
   @keyframes fi{to{opacity:1}}
   @keyframes mon{from{stroke-dashoffset:250}to{stroke-dashoffset:0}}
   @media (prefers-reduced-motion:reduce){#splash *{animation:none!important}.lg svg.ecg,.lg .ring,.lg .gl,.lg .sh{display:none}.ld{opacity:1}}
-/* 🎄 연말 꾸밈: html.xm 일 때만 (아래 XM 스크립트가 2026-12-31까지만 붙임) */
-  #xmL,.xh,.xg,.xs{display:none}
-  .xm #bar{background:#0F3D2E}
-  .xm #xmL{display:block;position:fixed;left:0;right:0;top:env(safe-area-inset-top);height:17px;z-index:4;pointer-events:none;overflow:hidden}
-  #xmL i{position:absolute;inset:0;background:0 0/120px 17px repeat-x}
-  #xmL .o2{animation:xtw 1.8s ease-in-out 12}#xmL .o3{animation:xtw 1.8s ease-in-out .9s 12}
-  @keyframes xtw{0%,100%{opacity:1}50%{opacity:.25}}
-  #xmS{position:fixed;inset:0;z-index:6;pointer-events:none;overflow:hidden;transition:opacity 1.6s ease}
-  #xmS.off{opacity:0}
-  #xmS b{position:absolute;top:-24px;animation:xfl linear infinite;will-change:transform}
-  #xmS svg{display:block;width:100%;height:100%;stroke:#8FB4DC;stroke-width:2;stroke-linecap:round;fill:none}
-  @keyframes xfl{from{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(var(--dx),52vh,0) rotate(120deg)}to{transform:translate3d(0,calc(100vh + 48px),0) rotate(240deg)}}
-  .xm .xh{display:block;position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;z-index:3;transform-origin:12.56% 50%;animation:xhat .7s cubic-bezier(.2,.9,.3,1) 1.15s both,idle 1.4s ease-in-out 2.7s infinite}
-  @keyframes xhat{0%{opacity:0;transform:translateY(-34%) rotate(9deg)}55%{opacity:1;transform:translateY(0) rotate(-3deg)}78%{transform:rotate(1.2deg)}100%{opacity:1;transform:none}}
-  .xm .xg{display:block;font-size:20px;font-weight:700;color:#0F3D2E;animation:fi .5s ease 1.5s both;opacity:0;margin-bottom:-14px}
-  .xm .xs{display:block;position:absolute;left:0;right:0;bottom:0;width:100%;height:min(26vh,210px);overflow:visible}
-  @media (prefers-reduced-motion:reduce){#xmL i{animation:none!important}.xm .xg{opacity:1}}
   #net{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#15171C;color:#fff;border-radius:999px;padding:10px 18px;font:600 14px -apple-system,"Apple SD Gothic Neo",sans-serif;display:none;z-index:6}
 #pask{position:fixed;inset:0;z-index:50;background:rgba(10,12,18,.45);display:flex;align-items:center;justify-content:center;padding:24px}#pask .pk{background:#fff;color:#14171F;border-radius:18px;padding:22px 20px 16px;max-width:320px;width:100%;text-align:center;font:15px/1.55 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.25)}#pask .pk>b{font-size:18px}#pask p{margin:10px 0 16px;color:#4A505C}#pask .pb{display:flex;gap:8px}#pask button{flex:1;font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px;cursor:pointer;background:#F1EFEA;color:#4A505C}#pask #pky{background:#D7263D;color:#fff}#pask button:disabled{opacity:.6}
 </style>
@@ -100,28 +83,16 @@
   <div class="rr"><img class="rt" src="logo-full.png" alt=""><img class="rb" src="logo-full.png" alt=""><i class="sh"></i></div>
   <svg class="ecg" viewBox="0 0 935 240" aria-hidden="true"><path class="a" pathLength="100" d="M-300 143.33 H22 L48 106.5 L60.5 173 L88 54.5 L109 226.5 L129 115 L141 143.33 H1235"/><circle r="7"/></svg>
   <div class="ln l1"><img src="logo-full.png" alt=""></div><div class="ln l2"><img src="logo-full.png" alt=""></div>
-<svg class="xh" viewBox="0 0 935 240" aria-hidden="true"><defs><linearGradient id="xh1" x1="0" y1="0" x2="1" y2=".7"><stop offset="0" stop-color="#C8000F"/><stop offset=".45" stop-color="#F0182A"/><stop offset="1" stop-color="#B4000D"/></linearGradient><clipPath id="xh3"><path d="M0 26Q0 0 26 0H150C205 0 236 36 236 74 236 110 210 143 170 143H0Z"/></clipPath></defs><g clip-path="url(#xh3)"><path d="M-20 44Q70 62 166 12" fill="none" stroke="#7A0009" stroke-opacity=".38" stroke-width="22" stroke-linecap="round"/></g><g transform="translate(68 14) rotate(-13)"><path d="M72 4C70-52 44-104-8-112-62-120-108-84-118-34-100-56-86-62-72-58-76-38-76-18-74 4-40 18 40 18 72 4Z" fill="url(#xh1)"/><g fill="none" stroke="#8E000A" stroke-linecap="round" stroke-opacity=".5" stroke-width="5"><path d="M-72-56C-50-54-30-66-20-82"/><path d="M-66-30C-46-30-24-38-8-54" stroke-opacity=".3"/><path d="M50-6C52-34 44-56 32-72" stroke-opacity=".28"/></g><path d="M-92-78C-70-102-36-108-8-101" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/><g fill="#C2CFDD" stroke="#C2CFDD" stroke-width="3"><circle cx="-80" cy="0" r="13.6"/><circle cx="-65" cy="4" r="13.1"/><circle cx="-51" cy="7" r="14.1"/><circle cx="-36" cy="9" r="13.3"/><circle cx="-22" cy="10" r="13.0"/><circle cx="-7" cy="11" r="14.2"/><circle cx="7" cy="11" r="16.0"/><circle cx="22" cy="10" r="15.5"/><circle cx="36" cy="9" r="15.4"/><circle cx="51" cy="7" r="13.5"/><circle cx="65" cy="4" r="14.6"/><circle cx="80" cy="0" r="13.7"/><circle cx="-108" cy="-22" r="9.7"/><circle cx="-111" cy="-16" r="9.5"/><circle cx="-117" cy="-13" r="9.8"/><circle cx="-123" cy="-16" r="11.6"/><circle cx="-126" cy="-22" r="11.3"/><circle cx="-123" cy="-28" r="11.3"/><circle cx="-117" cy="-31" r="11.3"/><circle cx="-111" cy="-28" r="9.7"/><circle cx="-117" cy="-22" r="14"/></g><g fill="#fff"><circle cx="-80" cy="0" r="13.6"/><circle cx="-65" cy="4" r="13.1"/><circle cx="-51" cy="7" r="14.1"/><circle cx="-36" cy="9" r="13.3"/><circle cx="-22" cy="10" r="13.0"/><circle cx="-7" cy="11" r="14.2"/><circle cx="7" cy="11" r="16.0"/><circle cx="22" cy="10" r="15.5"/><circle cx="36" cy="9" r="15.4"/><circle cx="51" cy="7" r="13.5"/><circle cx="65" cy="4" r="14.6"/><circle cx="80" cy="0" r="13.7"/></g><g fill="#fff"><circle cx="-108" cy="-22" r="9.7"/><circle cx="-111" cy="-16" r="9.5"/><circle cx="-117" cy="-13" r="9.8"/><circle cx="-123" cy="-16" r="11.6"/><circle cx="-126" cy="-22" r="11.3"/><circle cx="-123" cy="-28" r="11.3"/><circle cx="-117" cy="-31" r="11.3"/><circle cx="-111" cy="-28" r="9.7"/><circle cx="-117" cy="-22" r="14"/></g><path d="M-82 11Q0 33 82 11" fill="none" stroke="#C9D6E4" stroke-opacity=".6" stroke-width="7" stroke-linecap="round"/><path d="M-128-12Q-116-4-106-13" fill="none" stroke="#C9D6E4" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/></g></svg>
-</div><div class="xg"></div><svg class="xs" viewBox="0 0 400 180" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M-2000 110H-400Q-150 70 60 112T420 96 800 110H2400V182H-2000Z" fill="#E3ECF5"/><g transform="translate(48 106) scale(0.8)" fill="#2F6B53"><path d="M0-70 17-42H9L24-20H13L30 4H-30L-13-20H-24L-9-42H-17Z"/><path d="M-4 4H4V14H-4Z" fill="#7A5A44"/></g><g transform="translate(88 112) scale(0.55)" fill="#4C8A70"><path d="M0-70 17-42H9L24-20H13L30 4H-30L-13-20H-24L-9-42H-17Z"/><path d="M-4 4H4V14H-4Z" fill="#7A5A44"/></g><g transform="translate(322 102) scale(0.6)" fill="#4C8A70"><path d="M0-70 17-42H9L24-20H13L30 4H-30L-13-20H-24L-9-42H-17Z"/><path d="M-4 4H4V14H-4Z" fill="#7A5A44"/></g><g transform="translate(360 104) scale(0.95)" fill="#2F6B53"><path d="M0-70 17-42H9L24-20H13L30 4H-30L-13-20H-24L-9-42H-17Z"/><path d="M-4 4H4V14H-4Z" fill="#7A5A44"/></g><path d="M-2000 146H-400Q-120 112 120 142T480 132 800 146H2400V182H-2000Z" fill="#F7FAFD"/></svg><div class="ld"><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M0 14 H38 L44 9 L50 14 L56 2 L63 22 L68 11 L73 14 H120"/></svg><span>불러오는 중</span></div></div>
-<div id="xmL" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+</div><div class="ld"><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M0 14 H38 L44 9 L50 14 L56 2 L63 22 L68 11 L73 14 H120"/></svg><span>불러오는 중</span></div></div>
 <script>
-/* 🎄 XM 연말 꾸밈: 한국 날짜 2026-12-31까지만 보이고 새해부터 저절로 꺼짐. 25일까지 「메리 크리스마스」, 그 뒤 「따뜻한 연말 보내세요」.
-   눈은 앱을 열 때(와 5분 넘게 나갔다 올 때) 12초만 내림. 전부 누름을 막지 않음(pointer-events:none). 바로 끄려면 XMEND를 지난 날짜로 */
-(function(){try{var XMEND='2026-12-31',D=function(){return new Date(Date.now()+324e5).toISOString().slice(0,10);};
-  if(D()>XMEND)return;
-  var R=document.documentElement,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;R.classList.add('xm');
-  document.querySelector('meta[name="theme-color"]').content='#0F3D2E';
-  document.querySelector('.xg').textContent=D()<='2026-12-25'?'메리 크리스마스':'따뜻한 연말 보내세요';
-  var bg=function(c,h){document.querySelector('#xmL .'+c).style.backgroundImage='url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="17">'+h+'</svg>')+'")';},
-    bulb=function(x,y,c){return '<rect x="'+(x-1.5)+'" y="'+(y-1)+'" width="3" height="3" fill="#1F4D3B"/><ellipse cx="'+x+'" cy="'+(y+6)+'" rx="3.2" ry="4.6" fill="'+c+'"/><ellipse cx="'+(x-1)+'" cy="'+(y+4.6)+'" rx=".9" ry="1.5" fill="#fff" opacity=".7"/>';};
-  bg('o1','<path d="M0 .8Q60 9.5 120 .8" fill="none" stroke="#1F4D3B" stroke-width="1.6"/>');
-  bg('o2',bulb(15,2.6,'#E30011')+bulb(75,4.6,'#F2A900'));
-  bg('o3',bulb(45,4.6,'#12915A')+bulb(105,2.6,'#2F74D0'));
-  var T=0;function snow(){if(rm||document.getElementById('xmS'))return;var o=document.createElement('div'),h='',n=innerWidth>760?26:15;o.id='xmS';o.setAttribute('aria-hidden','true');
-    for(var i=0;i<n;i++){var z=9+Math.random()*11,t=7+Math.random()*6;h+='<b style="left:'+((i+Math.random())/n*100).toFixed(1)+'%;width:'+z.toFixed(0)+'px;height:'+z.toFixed(0)+'px;opacity:'+(.5+Math.random()*.4).toFixed(2)+';--dx:'+(Math.random()*60-30).toFixed(0)+'px;animation-duration:'+t.toFixed(1)+'s;animation-delay:-'+(Math.random()*t).toFixed(1)+'s"><svg viewBox="0 0 24 24"><path d="M12 2V22M3.3 7 20.7 17M20.7 7 3.3 17M9.5 3.8 12 6.3 14.5 3.8M9.5 20.2 12 17.7 14.5 20.2"/></svg></b>';}
-    o.innerHTML=h;document.body.appendChild(o);setTimeout(function(){o.classList.add('off');setTimeout(function(){o.remove();},1700);},12000);}
-  snow();
-  document.addEventListener('visibilitychange',function(){if(document.hidden)T=Date.now();else if(D()>XMEND)R.classList.remove('xm');else if(T&&Date.now()-T>3e5)snow();});
-}catch(e){}})();
+/* 🎉 특별한 날 꾸밈 날짜표 (한국 날짜). [이름, 시작, 끝] · 월-일이면 해마다, 연도가 있으면 그해만. 그림과 인사말은 theme.js · 특별한 날이 아니면 theme.js를 아예 안 불러옴
+   음력 명절은 앞뒤 이틀씩, 2031년까지 넣어 둠 · 견본: 주소 뒤에 ?theme=이름 */
+var TH=[['newyear','01-01','01-03'],['sam','03-01','03-01'],['child','05-05','05-05'],['nurse','05-12','05-12'],['gwang','08-15','08-15'],['fire','11-09','11-09'],['xmas','12-15','12-25'],['yearend','12-26','12-31'],
+  ['seol','2027-02-05','2027-02-09'],['seol','2028-01-25','2028-01-29'],['seol','2029-02-11','2029-02-15'],['seol','2030-02-01','2030-02-05'],['seol','2031-01-21','2031-01-25'],
+  ['chu','2027-09-13','2027-09-17'],['chu','2028-10-01','2028-10-05'],['chu','2029-09-20','2029-09-24'],['chu','2030-09-10','2030-09-14'],['chu','2031-09-29','2031-10-03']];
+function thNow(){var q=(location.search.match(/[?&]theme=([a-z]+)/)||[])[1];if(q)return q;var d=new Date(Date.now()+324e5).toISOString().slice(0,10);
+  for(var i=0;i<TH.length;i++){var t=TH[i],x=t[1].length>5?d:d.slice(5);if(x>=t[1]&&x<=t[2])return t[0];}return '';}
+if(thNow())(function(){var s=document.createElement('script');s.src='theme.js';s.async=true;document.head.appendChild(s);})();
 </script>
 <div id="net">인터넷 연결을 확인해 주세요</div>
 <script>
