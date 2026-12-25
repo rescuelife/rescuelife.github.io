@@ -70,6 +70,21 @@ var mug=function(x,y,k,t){var P=[0,72,144,216,288];return G('translate('+x+' '+y
  lf=function(x,y,a,k){return G('translate('+x+' '+y+') rotate('+a+') scale('+k+')',W('M0 0C-12-8-15-20-9-28L-5-26 0-40 5-26 9-28C15-20 12-8 0 0Z','#4F9A68')+S('M0-2V-30','#3B7D52',1.500));};
 SC.gwang=back('#DCE9DF')+pole(158,72,1.22)+S('M20 150Q30 112 62 88M34 120Q52 118 84 116','#7A6248',4)+lf(30,122,-60,.9)+lf(48,102,-30,.9)+lf(66,120,150,.7)+lf(84,92,50,.9)+lf(104,120,70,.8)+mug(62,84,.92,-8)+mug(94,122,.66,14)+mug(28,128,.6,-20)
  +S('M386 150Q376 122 346 106M372 126Q352 130 326 132','#7A6248',4)+lf(378,118,50,.9)+lf(364,104,20,.8)+lf(322,104,-60,.8)+lf(304,134,-70,.7)+mug(344,102,.8,10)+mug(374,134,.55,24)+mug(320,134,.58,-12)+hill('','#B9D6C2');
+/* 만세 (삼일절): 얼굴 없는 그림자. t 0 두루마기 · 1 치마저고리 · 2 갓 쓴 어른 · 3 댕기머리 / f 태극기 든 손(1 오른손, -1 왼손) */
+var man=function(x,y,k,t,c,f){var sk=t===1||t===3,a=t%2?3:0,h='';
+  if(f)h+=G('translate('+f*(21+a)+' -96)',S('M0 6V-44','#7A5A3C',2.200)+G('translate(19.500 -31) scale(.52)','<g class="xw">'+FLAG+'<path d="M-36-24h72v48h-72z" fill="none" stroke="#B9AE9C" stroke-width="1.200"/></g>'));
+  h+=W('M-8-61C-15-68-22-74-'+(25+a)+'-82L-'+(23+a)+'-97-'+(15+a)+'-97-'+(14+a)+'-85C-10-79-4-74 0-63 4-74 10-79 '+(14+a)+'-85L'+(15+a)+'-97 '+(23+a)+'-97 '+(25+a)+'-82C22-74 15-68 8-61Z',c)+C(-19-a,-99,4.300,c)+C(19+a,-99,4.300,c)+C(0,-73,8.800,c)+W('M-4-68H4V-60H-4Z',c);
+  h+=sk?W('M-9-63Q0-67 9-63L10-46C19-32 24-16 25-3Q0 4-25-3C-24-16-19-32-10-46Z',c):W('M-10-63Q0-67 10-63L18-17Q0-12-18-17Z',c)+S('M-6.500-18V-2M6.500-18V-2',c,8);
+  if(t===2)h+='<ellipse cx="0" cy="-79" rx="18" ry="3.600" fill="'+c+'"/>'+W('M-7-79-6-93Q0-95 6-93L7-79Z',c);
+  if(t===1)h+=C(0,-83,4.600,c);if(t===3)h+=S('M7-70Q15-58 12-44',c,4);
+  return G('translate('+x+' '+y+') scale('+k+')',h);};
+SC.sam=(function(){var h='<defs><radialGradient id="xdn" gradientUnits="userSpaceOnUse" cx="200" cy="120" r="330" gradientTransform="translate(200 0) scale(1.500 1) translate(-200 0)"><stop offset="0" stop-color="#F6C98B" stop-opacity=".85"/><stop offset=".45" stop-color="#F9DDB4" stop-opacity=".5"/><stop offset="1" stop-color="#FBEBD3" stop-opacity="0"/></radialGradient></defs><path d="M-700-230H1100V182H-700Z" fill="url(#xdn)"/>',i,n=0,F=[1,0,-1,1,0,0],ok=function(v){for(var j=-9;j<15;j++){var q=F[(j+18)%6];if(q&&Math.abs(j*68+30+q*22-v)<40)return 0;}return 1;};
+  h+=W('M-2000 118H-90Q-10 78 70 108 150 64 230 104 320 72 400 106 450 92 500 118H2400V182H-2000Z','#E2C9A4');
+  for(i=-14;i<24;i++)h+=man(i*46+12,146+(i&1)*3,.62,[0,1,2,0,3,1,0][(i+28)%7],'#A98F70',0);
+  for(i=-12;i<20;i++)h+=man(i*52+38,158+(i&1)*3,.8,[1,0,3,0,1,2,0][(i+28)%7],'#75634F',i%3===0&&ok(i*52+55)?1:0);
+  h+=W('M-2000 160Q200 146 2400 160V182H-2000Z','#54483C');
+  for(i=-9;i<15;i++){n=(i+18)%6;h+=man(i*68+30,174,n===4?.74:1,[2,1,0,3,3,0][n],'#2A2622',F[n]);}
+  return h+W('M-2000 172Q200 166 2400 172V182H-2000Z','#2A2622');})();
 SC.aid=back('#E1EFE7')+'<path class="xe" pathLength="100" d="M-700 66H96L108 46 122 92 134 66H182L200 78C146 44 156 2 182 2 193 2 200 11 200 20 200 11 207 2 218 2 244 2 254 44 200 78L218 66H266L278 46 292 92 304 66H1100" fill="none" stroke="#E30011" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'+G('translate(200 124)',S('M-15-24V-31Q-15-36-10-36H10Q15-36 15-31V-24','#5A6572',5)+'<rect x="-46" y="-25" width="92" height="52" rx="8" fill="#fff" stroke="#12915A" stroke-width="4"/>'+W('M-6-16H6V-5H17V7H6V18H-6V7H-17V-5H-6Z','#12915A'))+hill('','#C4DFD0');
 SC.labor=back('#E3ECF5')+G('translate(196 58) scale(1.15)',W('M0 4H76V66H0Z','#fff',' stroke="#C3CAD2" stroke-width="2"')+W('M76 18H98L114 42V66H76Z','#fff',' stroke="#C3CAD2" stroke-width="2"')+W('M82 24H95L105 42H82Z','#CFE4F5')+W('M0 44H114V52H0Z','#E30011')+W('M34 12H42V20H50V28H42V36H34V28H26V20H34Z','#12915A')+W('M50-4H70V4H50Z','#E30011')+C(26,68,13,'#1C2026')+C(26,68,5.500,'#AEB8C2')+C(90,68,13,'#1C2026')+C(90,68,5.500,'#AEB8C2'))+hill('','#F2F5F9')+crew(66,92,.98,H1,1)+crew(116,96,.94,H2,0)+crew(164,94,.98,H1,0);
 SC.hangul=/*HS*/back('#DDE6F0')+G('translate(200 78)',W('M-104-46H104V52H-104Z','#FBF4E1')+S('M-104-46H104M-104 52H104','#E2D3AC',2)+W('M-114-54H-100V60H-114ZM100-54H114V60H100Z','#8A5A33')+W('M-112-62H-102V-54H-112ZM102-62H112V-54H102ZM-112 60H-102V68H-112ZM102 60H112V68H102Z','#C99A4B')+[['ㄱ',-72,-6],['ㄴ',-36,-6],['ㄷ',0,-6],['ㄹ',36,-6],['ㅁ',72,-6],['ㅏ',-72,36],['ㅑ',-36,36],['ㅓ',0,36],['ㅕ',36,36],['ㅗ',72,36]].map(function(p){return '<text x="'+p[1]+'" y="'+p[2]+'" text-anchor="middle" font-family=\"Apple SD Gothic Neo,Noto Serif KR,Batang,serif\" font-weight=\"800\" font-size="28" fill="#2A2F38">'+p[0]+'</text>';}).join(''))+G('translate(344 84) rotate(24)',W('M-5-74H5V12H-5Z','#A8693C')+W('M-7 10H7V18H-7Z','#D9A520')+W('M-8 18H8Q9 36 0 52-9 36-8 18Z','#23262C'))+hill('','#EEF3F8');
@@ -79,7 +94,7 @@ var T={
  yearend:{g:'따뜻한 연말 보내세요',bar:'#0F3D2E',line:['bulb',B4],fall:['snow',['#8FB4DC']],hat:SANTA,scene:SC.xmas},
  newyear:{g:'새해 복 많이 받으세요',bar:'#1E3F68',line:['flag',['#F2603A','#F6B23C','#2C5C93']],fall:['star',['#F6B23C','#F2885A','#E9C46A']],scene:SC.newyear},
  seol:{g:'설날, 새해 복 많이 받으세요',bar:'#3B4552',line:['flag',['#D0342C','#F2B705','#2F74D0','#2F9E6B','#F7F3E8']],fall:['snow',['#9DBBDC']],hat:GAT,scene:SC.seol},
- sam:{g:'삼일절, 그날의 외침을 기억합니다',bar:'#15171C',scene:SC.flag},
+ sam:{g:'삼일절, 그날의 외침을 기억합니다',bar:'#15171C',scene:SC.sam},
  child:{g:'어린이날, 모두 웃는 하루 되세요',bar:'#2F74D0',line:['flag',P5],fall:['balloon',P5,1],hat:PARTY,scene:SC.child},
  nurse:{g:'국제 간호사의 날, 늘 고맙습니다',bar:'#A8455B',line:['flag',['#F28CA0','#fff0f3','#F9B8C4']],fall:['heart',['#F28CA0','#F9B8C4','#E8708A'],1],scene:SC.nurse},
  gwang:{g:'광복절, 빛을 되찾은 날',bar:'#15171C',fall:['petal',['#F0B9D3','#F6D3E2','#E79FC0']],scene:SC.gwang},
